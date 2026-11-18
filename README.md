@@ -259,6 +259,9 @@ aside/
 
 Apache 2.0 License - see [LICENSE](LICENSE) for details.
 
+## Acknowledgements
+This project has received funding from the European Union’s Horizon Europe research and innovation programme under Grant Agreement No 101189689 (ACHILLES).
+
 ## 📧 Contact
 
 For questions or issues, please open a [GitHub issue](https://github.com/egozverev/aside/issues) or contact the authors through the paper correspondence.
